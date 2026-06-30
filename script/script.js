@@ -7,6 +7,8 @@ copyButton.addEventListener("click", () => {
     .then(() => {
       copyMessage.textContent = "Server IP copied, time to join in!";
       copyMessage.style.color = "green";
+      copyMessage.style.fontFamily = "Inter, Helvetica";
+      copyMessage.style.fontSize = "20px";
       setTimeout(() => {
         copyMessage.textContent = "";
       }, 3000);
@@ -14,6 +16,8 @@ copyButton.addEventListener("click", () => {
     .catch((err) => {
       copyMessage.textContent = "Copy failed, somewhow...";
       copyMessage.style.color = "red";
+      copyMessage.style.fontFamily = "Inter, Helvetica";
+      copyMessage.style.fontSize = "20px";
     });
 });
 

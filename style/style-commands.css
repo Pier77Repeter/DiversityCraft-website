@@ -289,6 +289,7 @@ strong {
 
 .main-container .commands-image,
 .main-container .anonchat-image,
+.main-container .teams-image,
 .main-container .donatorrole-image {
   position: relative;
   width: 100%;
@@ -314,6 +315,11 @@ strong {
 .main-container .donatorrole-image {
   aspect-ratio: 822 / 227;
   background-image: url("../media/donatorrole.jpg");
+}
+
+.main-container .teams-image {
+  aspect-ratio: 822 / 315;
+  background-image: url("../media/teams_announced.jpg");
 }
 
 .main-container .divider-wrapper {
