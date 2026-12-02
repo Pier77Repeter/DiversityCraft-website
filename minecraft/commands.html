@@ -1,156 +1,149 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8" />
+    <meta content="DiversityCraft" property="og:title" />
+    <meta
+      content="DiversityCraft is a community created back on the 4th of February 2014 as an unique survival server. Since it's beginning the server never had any type of moderation or rules to follow, giving the players full freedom. Server IP: diversitycraft.org - Java version: 1.21.11"
+      property="og:description" />
+    <meta content="https://www.diversitycraft.org/" property="og:url" />
+    <meta content="https://www.diversitycraft.org/media/logo_small.jpg" property="og:image" />
+    <title>DiversityCraft - Commands</title>
+    <link rel="icon" href="../media/logo_small.png" />
+    <link rel="stylesheet" href="../style/style-commands.css" />
+    <script defer src="../script/script-pages.js"></script>
+    <link rel="stylesheet" href="../style/christmas.css" />
+    <script defer src="../script/christmas.js"></script>
+  </head>
 
-<head>
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<meta charset="utf-8" />
-	<meta content="DiversityCraft" property="og:title" />
-	<meta
-		content="DiversityCraft is a community created back on the 4th of February 2014 as an unique survival server. Since it's beginning the server never had any type of moderation or rules to follow, giving the players full freedom. Server IP: diversitycraft.org - Java version: 1.21.11"
-		property="og:description" />
-	<meta content="https://www.diversitycraft.org/" property="og:url" />
-	<meta content="https://www.diversitycraft.org/media/logo_small.jpg" property="og:image" />
-	<title>DiversityCraft - Commands</title>
-	<link rel="icon" href="../media/logo_small.png">
-	<link rel="stylesheet" href="../style/style-commands.css" />
-	<script defer src="../script/script-pages.js"></script>
-</head>
-
-<body>
-	<main class="main-container">
-		<header class="logo-container">
-			<a href="../index.html"><img class="dc-logo" src="../media/logo.png" alt="DiversityCraft Logo" /></a>
-		</header>
-		<div class="title-wrapper">
-			<h1 class="page-title-text">/minecraft/ - Commands</h1>
-		</div>
-		<div class="banner-container">
-			<img class="banner" id="randomImage" src="" alt="DiversityCraft Banner" />
-		</div>
-		<nav class="nav-container" aria-label="Site Navigation">
-			<div class="nav-divider" role="separator"></div>
-			<h2 class="nav-title">Navigation Menu</h2>
-			<p class="nav-options">
-				<span class="nav-links">[<a href="../index.html">Return Home</a>]
-					[<a href="commands.html">Refresh Page</a>]
-					[<a href="modifications.html">See Modifications</a>]
-					[<a href="https://dcstore.craftingstore.net/">See Store</a>]
-				</span>
-			</p>
-			<div class="nav-divider" role="separator"></div>
-		</nav>
-		<section class="content-container" aria-label="Server Chat Commands">
-			<div class="content-header">
-				<h2 class="section-title">Server Chat Commands</h2>
-			</div>
-			<div class="content-body">
-				<article class="info-table" aria-labelledby="general-commands-title">
-					<h3 class="info-title" id="general-commands-title">General Commands</h3>
-					<p class="info-description">
-						Commands might be removed, changed, or new might be added in the future, any changes will posted on the
-						news page
-					</p>
-					<p class="command-list">
-						<b>- /help</b> See all the aviable commands<br />
-						<b>- /stats</b> Get informations about the server&#39;s world<br />
-						<b>- /msg [player name]</b> Send a private message to the player<br />
-						<b>- /r</b> Reply to the latest private messages that you&#39;ve received<br />
-						<b>- /ignore [player name]</b> Ignore a player from chat temporarily<br />
-						<b>- /ignorehard [player name]</b> Ignore a player from chat permantly<br />
-						<b>- /ignorelist</b> Shows the list of all players you&#39;ve blocked<br />
-						<b>- /togglechat</b> Hide/Show the chat<br />
-						<b>- /toggleprivatemessages</b> Hide/Show private messages<br />
-						<b>- /sit</b> You just sit (press shift to stop sitting)<br />
-						<b>- /crawl</b> Crawl when you want (press shift to stop crawling)
-					</p>
-					<div class="commands-image" role="img" aria-label="List of main commands"></div>
-				</article>
-				<div class="divider-wrapper">
-					<hr class="content-divider" />
-				</div>
-				<article class="info-table" aria-labelledby="anon-chat-title">
-					<h3 class="info-title" id="anon-chat-title">Anonymous Chat System</h3>
-					<p class="info-description">
-						The server has a system to anonymize your messages in chat, anonymized message aren&#39;t saved nor logged
-					</p>
-					<p class="command-list">
-						<b>- /anon</b> Anonymizes your messages in chat (ONLY IN PUBLIC CHAT)<br />
-						<b>- /unanon</b> Stop anonymizing your messages in chat<br />
-						<b>- /toggleanons</b> Hide/Show anonymized players in chat<br />
-						<b>- /infoanon</b> Get more informations on how to use this system
-					</p>
-					<div class="anonchat-image" role="img" aria-label="Anonymous Chat Sys in action"></div>
-				</article>
-				<div class="divider-wrapper">
-					<hr class="content-divider" />
-				</div>
-				<article class="info-table" aria-labelledby="teams-title">
-					<h3 class="info-title" id="teams-title">Factions Commands</h3>
-					<p class="info-description">
-						The server has a small but functional teams/factions system, you can create, disband, ally or decleare war
-						on other teams
-					</p>
-					<p class="command-list">
-						<b>- /team join [team]</b> Joins the specified team<br />
-						<b>- /team create [team]</b> Creates a new team with that name<br />
-						<b>- /team leave [message]</b> Leaves the current team<br />
-						<b>- /team chat [message]</b> Toggle between normal and team chat<br />
-						<b>- /team info [team/player]</b> Provides information on the team or the team that the specified player is
-						in<br />
-						<b>- /team top</b> View the top teams on the server<br />
-						<b>- /team rank [team]</b> View the rank of a team<br />
-						<b>- /team allychat [message]</b> Send a message that only team allies can see<br />
-						<b>- /team echest</b> Open your team's ender chest<br />
-						<b>- /team invite [player]</b> Invites the specified player to the team<br />
-						<b>- /team kick [player]</b> Kicks the specified player from the team<br />
-						<b>- /team ban [player]</b> Bans a player from the team<br />
-						<b>- /team unban [player]</b> Allows the specified player to join back into the team<br />
-						<b>- /team disband [player]</b> Forces all members of the team to leave (cannot be undone)<br />
-						<b>- /team name [name]</b> Changes the name of the team<br />
-						<b>- /team description [description]</b> Changes the description of the team<br />
-						<b>- /team open</b> Toggles if the team is invite-only or open to everyone<br />
-						<b>- /team promote [player]</b> Promotes a player to the next rank<br />
-						<b>- /team demote [player]</b> Demotes a player from their current rank<br />
-						<b>- /team title [player/me] [title]</b> Change that players title within the team<br />
-						<b>- /team color [color]</b> Change the color of the team name<br />
-						<b>- /team ally [team]</b> Request / accept an alliance with another team<br />
-						<b>- /team neutral [team]</b> Remove an alliance with another team<br />
-						<b>- /team setowner [player]</b> Set a member of the team to be the new team owner<br />
-						<b>- /team tag</b> Change the teams tag<br />
-					</p>
-					<div class="teams-image" role="img" aria-label="Factions system"></div>
-				</article>
-				<div class="divider-wrapper">
-					<hr class="content-divider" />
-				</div>
-				<article class="info-table" aria-labelledby="donators-commands-title">
-					<h3 class="info-title" id="donators-commands-title">Donators Exclusive Commands</h3>
-					<p class="info-description">
-						These commands are only available to the people who bought the "Donator rank" on the store: &#1;<a
-							class="highlighted-link" href="https://dcstore.craftingstore.net/">here</a>
-					</p>
-					<p class="command-list">
-						<b>- /donator</b> Gives you the list of all exclusive commands<br />
-						<b>- /bellyflop</b> Pose command, press shift to stop<br />
-						<b>- /lay</b> Pose command, press shift to stop<br />
-						<b>- /spin</b> Pose command, press shift to stop<br />
-						<b>- /playtime</b> View your joindate, playtime and how many times you joined<br />
-						<b>- /topplaytime</b> View the leaderboard of the most active players<br />
-						<br />
-						<b>External perks:</b><br />
-						- Donator rank on the Discord server <a class="highlighted-link" href="https://discord.gg/KxadTdz">here</a>
-					</p>
-					<div class="donatorrole-image" role="img" aria-label="Discord Donator role screenshot"></div>
-				</article>
-			</div>
-		</section>
-		<div class="footer-divider-wrapper">
-			<hr class="footer-divider" />
-		</div>
-		<footer class="footer-container">
-			<p class="footer-text">DiversityCraft© 2014-2026</p>
-		</footer>
-	</main>
-</body>
-
+  <body>
+    <main class="main-container">
+      <header class="logo-container">
+        <a href="../index.html"><img class="dc-logo" src="../media/christmas-logo.png" alt="DiversityCraft Logo" /></a>
+      </header>
+      <div class="title-wrapper">
+        <h1 class="page-title-text">/minecraft/ - Commands</h1>
+      </div>
+      <div class="banner-container">
+        <img class="banner" id="randomImage" src="" alt="DiversityCraft Banner" />
+      </div>
+      <nav class="nav-container" aria-label="Site Navigation">
+        <div class="nav-divider" role="separator"></div>
+        <h2 class="nav-title">Navigation Menu</h2>
+        <p class="nav-options">
+          <span class="nav-links"
+            >[<a href="../index.html">Return Home</a>] [<a href="commands.html">Refresh Page</a>] [<a href="modifications.html">See Modifications</a>] [<a
+              href="https://dcstore.craftingstore.net/"
+              >See Store</a
+            >]
+          </span>
+        </p>
+        <div class="nav-divider" role="separator"></div>
+      </nav>
+      <section class="content-container" aria-label="Server Chat Commands">
+        <div class="content-header">
+          <h2 class="section-title">Server Chat Commands</h2>
+        </div>
+        <div class="content-body">
+          <article class="info-table" aria-labelledby="general-commands-title">
+            <h3 class="info-title" id="general-commands-title">General Commands</h3>
+            <p class="info-description">Commands might be removed, changed, or new might be added in the future, any changes will posted on the news page</p>
+            <p class="command-list">
+              <b>- /help</b> See all the aviable commands<br />
+              <b>- /stats</b> Get informations about the server&#39;s world<br />
+              <b>- /msg [player name]</b> Send a private message to the player<br />
+              <b>- /r</b> Reply to the latest private messages that you&#39;ve received<br />
+              <b>- /ignore [player name]</b> Ignore a player from chat temporarily<br />
+              <b>- /ignorehard [player name]</b> Ignore a player from chat permantly<br />
+              <b>- /ignorelist</b> Shows the list of all players you&#39;ve blocked<br />
+              <b>- /togglechat</b> Hide/Show the chat<br />
+              <b>- /toggleprivatemessages</b> Hide/Show private messages<br />
+              <b>- /sit</b> You just sit (press shift to stop sitting)<br />
+              <b>- /crawl</b> Crawl when you want (press shift to stop crawling)
+            </p>
+            <div class="commands-image" role="img" aria-label="List of main commands"></div>
+          </article>
+          <div class="divider-wrapper">
+            <hr class="content-divider" />
+          </div>
+          <article class="info-table" aria-labelledby="anon-chat-title">
+            <h3 class="info-title" id="anon-chat-title">Anonymous Chat System</h3>
+            <p class="info-description">The server has a system to anonymize your messages in chat, anonymized message aren&#39;t saved nor logged</p>
+            <p class="command-list">
+              <b>- /anon</b> Anonymizes your messages in chat (ONLY IN PUBLIC CHAT)<br />
+              <b>- /unanon</b> Stop anonymizing your messages in chat<br />
+              <b>- /toggleanons</b> Hide/Show anonymized players in chat<br />
+              <b>- /infoanon</b> Get more informations on how to use this system
+            </p>
+            <div class="anonchat-image" role="img" aria-label="Anonymous Chat Sys in action"></div>
+          </article>
+          <div class="divider-wrapper">
+            <hr class="content-divider" />
+          </div>
+          <article class="info-table" aria-labelledby="teams-title">
+            <h3 class="info-title" id="teams-title">Factions Commands</h3>
+            <p class="info-description">The server has a small but functional teams/factions system, you can create, disband, ally or decleare war on other teams</p>
+            <p class="command-list">
+              <b>- /team join [team]</b> Joins the specified team<br />
+              <b>- /team create [team]</b> Creates a new team with that name<br />
+              <b>- /team leave [message]</b> Leaves the current team<br />
+              <b>- /team chat [message]</b> Toggle between normal and team chat<br />
+              <b>- /team info [team/player]</b> Provides information on the team or the team that the specified player is in<br />
+              <b>- /team top</b> View the top teams on the server<br />
+              <b>- /team rank [team]</b> View the rank of a team<br />
+              <b>- /team allychat [message]</b> Send a message that only team allies can see<br />
+              <b>- /team echest</b> Open your team's ender chest<br />
+              <b>- /team invite [player]</b> Invites the specified player to the team<br />
+              <b>- /team kick [player]</b> Kicks the specified player from the team<br />
+              <b>- /team ban [player]</b> Bans a player from the team<br />
+              <b>- /team unban [player]</b> Allows the specified player to join back into the team<br />
+              <b>- /team disband [player]</b> Forces all members of the team to leave (cannot be undone)<br />
+              <b>- /team name [name]</b> Changes the name of the team<br />
+              <b>- /team description [description]</b> Changes the description of the team<br />
+              <b>- /team open</b> Toggles if the team is invite-only or open to everyone<br />
+              <b>- /team promote [player]</b> Promotes a player to the next rank<br />
+              <b>- /team demote [player]</b> Demotes a player from their current rank<br />
+              <b>- /team title [player/me] [title]</b> Change that players title within the team<br />
+              <b>- /team color [color]</b> Change the color of the team name<br />
+              <b>- /team ally [team]</b> Request / accept an alliance with another team<br />
+              <b>- /team neutral [team]</b> Remove an alliance with another team<br />
+              <b>- /team setowner [player]</b> Set a member of the team to be the new team owner<br />
+              <b>- /team tag</b> Change the teams tag<br />
+            </p>
+            <div class="teams-image" role="img" aria-label="Factions system"></div>
+          </article>
+          <div class="divider-wrapper">
+            <hr class="content-divider" />
+          </div>
+          <article class="info-table" aria-labelledby="donators-commands-title">
+            <h3 class="info-title" id="donators-commands-title">Donators Exclusive Commands</h3>
+            <p class="info-description">
+              These commands are only available to the people who bought the "Donator rank" on the store: &#1;<a class="highlighted-link" href="https://dcstore.craftingstore.net/"
+                >here</a
+              >
+            </p>
+            <p class="command-list">
+              <b>- /donator</b> Gives you the list of all exclusive commands<br />
+              <b>- /bellyflop</b> Pose command, press shift to stop<br />
+              <b>- /lay</b> Pose command, press shift to stop<br />
+              <b>- /spin</b> Pose command, press shift to stop<br />
+              <b>- /playtime</b> View your joindate, playtime and how many times you joined<br />
+              <b>- /topplaytime</b> View the leaderboard of the most active players<br />
+              <br />
+              <b>External perks:</b><br />
+              - Donator rank on the Discord server <a class="highlighted-link" href="https://discord.gg/KxadTdz">here</a>
+            </p>
+            <div class="donatorrole-image" role="img" aria-label="Discord Donator role screenshot"></div>
+          </article>
+        </div>
+      </section>
+      <div class="footer-divider-wrapper">
+        <hr class="footer-divider" />
+      </div>
+      <footer class="footer-container">
+        <p class="footer-text">DiversityCraft© 2014-2026</p>
+      </footer>
+    </main>
+  </body>
 </html>

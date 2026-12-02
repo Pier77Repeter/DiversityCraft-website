@@ -6,10 +6,9 @@ This license is designed to be easy to understand. It explains what you **can** 
 
 ---
 
-## What you **ARE** allowed to do:
+## What you **ARE** allowed to do
 
 - **Personal and private use:** You are welcome to use this project for your own personal, private, and non-commercial purposes. This means you can:
-
   - Run the project privately.
   - Modify the project to suit your own personal needs.
   - Experiment with the code and learn from it.
@@ -18,16 +17,14 @@ This license is designed to be easy to understand. It explains what you **can** 
 
 ---
 
-## What you **ARE NOT** allowed to do:
+## What you **ARE NOT** allowed to do
 
 - **Public distribution of modified versions:** You **cannot** publicly share or distribute your own modified or derived versions of this project. This includes:
-
   - Making a public project based on this one.
   - Sharing the modified code on public platforms (like GitHub, public websites, etc.) if it's presented as a new or separate project.
   - Allowing the public to access or use your modified version as if it were your own public offering.
 
 - **Commercial use:** You **cannot** use this project for any commercial purposes. This means you **cannot**:
-
   - Sell the project itself.
   - Use it to offer services for which you charge money.
   - Use it in any way that generates revenue, directly or indirectly.
@@ -39,7 +36,7 @@ This license is designed to be easy to understand. It explains what you **can** 
 
 ---
 
-## Important notes:
+## Important notes
 
 - **No warranty:** This project is provided "as is" without any warranty. The creator is not responsible for any issues or damages that may arise from its use.
 - **Intention:** The intention of this license is to allow personal learning and private use while preventing commercial exploitation and public redistribution of modified versions that could be seen as competing projects.
@@ -47,4 +44,4 @@ This license is designed to be easy to understand. It explains what you **can** 
 
 ---
 
-**DiversityCraft© 2021-2025 Copyright**
+**DiversityCraft© 2021-2026 Copyright**
