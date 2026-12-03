@@ -29,6 +29,7 @@ a:hover {
   color: red;
 }
 
+/* Page layout */
 .main-container {
   display: flex;
   flex-direction: column;
@@ -41,6 +42,7 @@ a:hover {
   margin: 0 auto;
 }
 
+/* Logo header */
 .main-container .logo-container {
   display: flex;
   flex-direction: column;
@@ -63,6 +65,7 @@ a:hover {
   object-fit: cover;
 }
 
+/* FAQ page title */
 .main-container .div-wrapper {
   display: flex;
   flex-direction: column;
@@ -89,6 +92,7 @@ a:hover {
   margin: 0;
 }
 
+/* Banner */
 .main-container .banner-container {
   display: flex;
   flex-direction: column;
@@ -110,6 +114,7 @@ a:hover {
   object-fit: cover;
 }
 
+/* Navigation menu */
 .main-container .navmenu-container {
   display: inline-flex;
   flex-direction: column;
@@ -161,6 +166,7 @@ a:hover {
   margin: 0;
 }
 
+/* FAQ content panel */
 .main-container .faq-container {
   display: flex;
   flex-direction: column;
@@ -212,6 +218,7 @@ a:hover {
   white-space: nowrap;
 }
 
+/* FAQ grid layout */
 .main-container .faq-content-container {
   background-color: #ffffff;
   display: flex;
@@ -314,6 +321,7 @@ a:hover {
   width: 100%;
 }
 
+/* Bottom separator and copyright */
 .main-container .separator-bottom {
   background-color: #a52a2a;
   position: relative;

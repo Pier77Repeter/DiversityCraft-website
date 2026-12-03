@@ -35,6 +35,7 @@ strong {
   font-weight: 700;
 }
 
+/* Page layout */
 .main-container {
   display: flex;
   flex-direction: column;
@@ -47,6 +48,7 @@ strong {
   margin: 0 auto;
 }
 
+/* Logo header */
 .main-container .logo-container {
   display: flex;
   flex-direction: column;
@@ -69,6 +71,7 @@ strong {
   object-fit: cover;
 }
 
+/* Commands page title */
 .main-container .title-wrapper {
   display: flex;
   flex-direction: column;
@@ -95,6 +98,7 @@ strong {
   margin: 0;
 }
 
+/* Banner */
 .main-container .banner-container {
   display: flex;
   flex-direction: column;
@@ -116,6 +120,7 @@ strong {
   object-fit: cover;
 }
 
+/* Navigation menu */
 .main-container .nav-container {
   display: inline-flex;
   flex-direction: column;
@@ -183,6 +188,7 @@ strong {
   margin-bottom: 0;
 }
 
+/* Commands content */
 .main-container .content-container {
   display: flex;
   flex-direction: column;
@@ -225,6 +231,7 @@ strong {
   margin-bottom: 0;
 }
 
+/* Command tables and information */
 .main-container .content-body {
   flex-direction: column;
   gap: 15px;
@@ -287,6 +294,7 @@ strong {
   text-decoration: underline;
 }
 
+/* Command screenshots */
 .main-container .commands-image,
 .main-container .anonchat-image,
 .main-container .teams-image,
@@ -322,6 +330,7 @@ strong {
   background-image: url("../media/teams_announced.jpg");
 }
 
+/* Content and footer separators */
 .main-container .divider-wrapper {
   display: flex;
   flex-direction: column;
@@ -364,6 +373,7 @@ strong {
   margin: 0;
 }
 
+/* Footer */
 .main-container .footer-container {
   display: inline-flex;
   flex-direction: column;

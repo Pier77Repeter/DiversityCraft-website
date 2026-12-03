@@ -11,7 +11,7 @@ copyButton.addEventListener("click", () => {
       copyMessage.style.fontSize = "20px";
       setTimeout(() => {
         copyMessage.textContent = "";
-      }, 3000);
+      }, 6000);
     })
     .catch((err) => {
       copyMessage.textContent = "Copy failed, somewhow...";

@@ -1,3 +1,4 @@
+// pixel snow + toggle, wrapped in an IIFE so it never clashes with script.js / script-pages.js globals
 (() => {
   "use strict";
 
@@ -21,6 +22,7 @@
     },
   };
 
+  // snow is on by default; people with "reduce motion" get it off unless they turn it on
   const saved = store.get();
   let enabled = saved ? saved === "on" : !reduceMotion;
 
@@ -120,4 +122,18 @@
   else canvas.style.display = "none";
   syncLabel();
   document.body.appendChild(btn);
+
+  // news links (index.html -> misc/news.html#news-YYYYMMDD): pictures above the target
+  // finish loading after the browser first load, so re-align once the page has fully loaded
+  if (location.hash.length > 1) {
+    let target = null;
+    try {
+      target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    } catch (e) {
+      target = null;
+    }
+    if (target) {
+      window.addEventListener("load", () => target.scrollIntoView());
+    }
+  }
 })();
